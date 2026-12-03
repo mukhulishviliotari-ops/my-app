@@ -1,22 +1,12 @@
 {
-  "name": "maintersebs",
+  "name": "codeit-workspace",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint",
-    "check": "npm run lint && npm run build"
-  },
-  "dependencies": {
-    "next": "16.4.2",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
-  },
-  "devDependencies": {
-    "babel-plugin-react-compiler": "1.0.0",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.2"
+    "dev": "npm --prefix codeITProject run dev",
+    "build": "npm --prefix codeITProject run build",
+    "start": "npm --prefix codeITProject run start",
+    "lint": "npm --prefix codeITProject run lint",
+    "check": "npm --prefix codeITProject run lint && npm --prefix codeITProject run build"
   }
 }
